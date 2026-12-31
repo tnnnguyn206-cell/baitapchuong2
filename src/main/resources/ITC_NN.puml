@@ -1,0 +1,17 @@
+@startuml ITC_NN
+
+skinparam ClassAttributeIconSize 0
+
+class HCN {
+    -chieuDai : int
+    -chieuRong : int
+    +HCN()
+    +HCN(chieudai : int, chieurong : int)
+    +tinhChuVi() : int
+    +tinhDienTich() ; int
+}
+class Hinh{
+    +Hinh()
+}
+Hinh <|-- HCN : Quan he ke thua 
+@enduml

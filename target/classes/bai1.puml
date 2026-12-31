@@ -1,0 +1,18 @@
+@startuml bai1
+
+skinparam ClassAttributeIconSize 0
+
+class Point {
+    -x : int
+    -y : int
+    +Point(x : 0, y : 0)
+    +Point(x : int, y : int)
+    +khoiGan() :int
+    +diChuyen() :int
+    +hienThi() :void
+   
+}
+
+Hinh <|-- HCN : Quan he ke thua
+@enduml
+

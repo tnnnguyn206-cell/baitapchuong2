@@ -1,0 +1,18 @@
+@startuml bai2
+
+skinparam ClassAttributeIconSize 0
+
+class bai2 {
+    - ds: ArrayList<Double>
+    - n: int
+    - tong: double
+    - tbc: double
+
+    + main(args: String[]): void
+    + nhapDanhSach(): void
+    + xuatDanhSach(): void
+    + tinhTong(): double
+    + tinhTBC(): double
+}
+
+@enduml

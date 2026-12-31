@@ -1,0 +1,12 @@
+@startuml bai4
+
+skinparam ClassAttributeIconSize 0
+
+class bai4 {
+    - ds: ArrayList<Integer>
+    - n: int
+
+    + main(args: String[]): void
+}
+
+@enduml

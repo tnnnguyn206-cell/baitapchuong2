@@ -1,0 +1,18 @@
+@startuml bai5
+
+skinparam ClassAttributeIconSize 0
+
+class bai5 {
+    - list: ArrayList<String>
+    - sc: Scanner
+
+    + main(args: String[]): void
+    + menu(): void
+    + nhap(): void
+    + xuat(): void
+    + sapxep(): void
+    + ngaunhien(): void
+    + xoa(): void
+}
+
+@enduml
